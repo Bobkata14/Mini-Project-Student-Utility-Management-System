@@ -1,0 +1,7 @@
+D:\Programming Exerscise\CSharp\Projects\Mini Project Student Utility Management System\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+D:\Programming Exerscise\CSharp\Projects\Mini Project Student Utility Management System\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+D:\Programming Exerscise\CSharp\Projects\Mini Project Student Utility Management System\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+D:\Programming Exerscise\CSharp\Projects\Mini Project Student Utility Management System\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+D:\Programming Exerscise\CSharp\Projects\Mini Project Student Utility Management System\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\Programming Exerscise\CSharp\Projects\Mini Project Student Utility Management System\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+D:\Programming Exerscise\CSharp\Projects\Mini Project Student Utility Management System\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
